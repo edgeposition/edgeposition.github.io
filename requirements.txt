@@ -1,0 +1,5 @@
+pyserial>=3.5
+numpy>=1.23
+matplotlib>=3.7
+open3d>=0.17  # optional for --icp
+imageio>=2.31  # optional for saving map.png
