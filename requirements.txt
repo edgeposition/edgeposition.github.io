@@ -1,0 +1,4 @@
+numpy>=1.24
+numba>=0.59
+pyserial>=3.5
+opencv-python>=4.8
